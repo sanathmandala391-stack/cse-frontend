@@ -1,0 +1,643 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css");
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.topBarSection{
+  display:flex;
+  width:100%;
+  height:90px;
+  background-color: rgb(92, 92, 216);
+  position: relative;
+}
+.topBarSection h2{
+  color:white;
+margin-left: 30px;
+transition:2s;
+}
+.topBarSection h2:hover{
+  color:burlywood;
+  cursor: pointer;
+  transform: scale(1.05);
+  
+}
+.topBarSection .items{
+display:flex;
+justify-content: center;
+align-items: center;
+margin-left: 450px;
+
+}
+
+.items li{
+  display: flex;
+  align-items:center;
+  justify-content: center;
+  color:white;
+  margin-left:90px;
+  transition:1s;
+ font-weight: bold;
+}
+.items li:hover{
+transform: scale(1.05);
+cursor: pointer;
+}
+marquee{
+  background-color:aquamarine;
+  height:40px;
+  text-align: center;
+  font-weight: bold;
+  font-size: medium;
+}
+.welcome{
+  color:white;
+  background-image: url('/image2.jpeg');
+background-size: cover;
+background-position: center;
+  width:100%;
+  height:60vh;
+  margin-top:-46px;
+}
+ .welcome p{
+  padding-top:30px;
+  display:flex;
+  justify-content: space-evenly;
+  align-items:center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size:40px;
+  transition: 2s;
+}
+
+.welcome u{
+  display:flex;
+  justify-content: center;
+  text-decoration: none;
+}
+.welcome p:hover{
+  cursor: pointer;
+  transform: scale(1.05);
+}
+.welcome:hover{
+   color: greenyellow;
+}
+.buttons{
+  display:flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 50px;
+}
+.buttons button{
+  width:200px;
+  height:50px;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  background-color:white;
+  box-shadow: 5px 5px 5px 5px whitesmoke;
+  border-radius:10px;
+  border:none;
+  font-size:large;
+  font-weight: bold;
+  transition:2s;
+}
+i{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  color:rgb(41, 41, 189);
+  font-size: 25px;
+}
+.buttons button:hover{
+  cursor: pointer;
+  width:200px;
+  height:50px;
+  box-shadow: 5px 5px 5px black;
+  transform: scale(1.05);
+
+}
+.link{
+  text-decoration: none;
+}
+.image img{
+  width:150px;
+  height:150px;
+  border:1px solid black;
+}
+.hod{
+  
+  margin-top:20px;
+  margin-left:10px;
+}
+.hod button{
+  width:90px;
+  height:30px;
+  border-radius:10px;
+}
+.hod,button:hover{
+  cursor: pointer;
+}
+.footer{
+  width:100%;
+  height:40px;
+  margin-top:20px;
+  background-color:gray;
+  text-align: center;
+}
+.misson{
+  font-family:"sans-serif";
+}
+.misson j{
+  margin-left:30px;
+}
+.misson h2{
+  color: rgb(39, 39, 161);
+}
+.vision{
+  font-family: "sans-serif";
+}
+.vision h2{
+  color: rgb(39, 39, 161);
+}
+.contact {
+  margin-left:10px;
+}
+
+.timetables{
+  display:grid;
+  grid-template-rows: repeat(2,1fr);
+  grid-gap:5px;
+  margin-top:20px;
+  margin-left:10px;
+
+}
+.timetable-card{
+  margin-left:20px;
+  width:700px;
+  height:400px;
+  background-color:white;
+  box-shadow:5px 5px 5px 5px gray;
+}
+.timetable-card img{
+  margin-top:50px;
+  margin-left:80px;
+  border:1px solid black;
+  width:500px;
+  height: fit-content;
+}
+.timetable-card p{
+  margin-left:210px;
+}
+
+.notes{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  grid-template-rows: repeat(3,1fr);
+}
+.notes-card{
+  margin-top: 20px;
+  width:200px;
+  height:200px;
+  background-color:white;
+  box-shadow:5px 5px 5px 5px gray;
+  border-radius:20px;
+  margin-left:20px;
+  padding: 20px;
+}
+.notes-card button{
+  width:120px;
+  height:37px;
+  margin-left: 20px;
+  border-radius:40px;
+  border: none;
+  background-color: rgb(34, 215, 34);
+  color:white;
+  font-weight: bold;
+}
+.notes-card button:hover{
+  background-color: chartreuse;
+  cursor: pointer;
+}
+.notices{
+  display:flex;
+  flex-direction:column;
+  gap:40px;
+}
+.notice-card{
+  width:900px;
+  height:300px;
+  padding:20px;
+  background-color:white;
+  box-shadow:5px 5px 5px 5px gray;
+  margin-top:20px;
+  margin-left: 10px;
+}
+.notice-card h3{
+  color:rgb(19, 178, 241);
+}
+.notice-card p{
+  font-weight: bold;
+}
+
+.complaint {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 20px;
+}
+
+.complaint-card {
+  position: relative;
+  width: 900px;
+  height: 300px;
+  padding: 20px;
+  background-color: white;
+  box-shadow: 5px 5px 5px 5px gray;
+  margin-top: 20px;
+  margin-left: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+}
+.message {
+  flex-grow: 1;
+  font-size: 16px;
+  color: #333;
+  overflow: auto;
+  max-height: 200px;
+}
+.set {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  text-align: right;
+  font-size: 14px;
+  color:black;
+}
+.header{
+  width:1480px;
+  height:50px;
+  background-color:rgba(9, 167, 230, 0.897);
+  margin-left:20px;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+.header1{
+  width:1480px;
+  height:50px;
+  background-color:rgba(9, 167, 230, 0.897);
+  margin-left:20px;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+.header2{
+  width:1480px;
+  height:50px;
+  background-color:rgba(9, 167, 230, 0.897);
+  margin-left:20px;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+.header3{
+  width:1480px;
+  height:50px;
+  background-color:rgba(9, 167, 230, 0.897);
+  margin-left:20px;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+.loaderSection{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+/* For the Screen size*/
+
+
+
+@media screen and (min-width: 1200px) {
+  .topBarSection .items {
+    margin-left: 400px;
+  }
+  .welcome p {
+    font-size: 42px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .topBarSection {
+    height: 80px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .topBarSection .items {
+    margin-left: 0;
+    gap: 30px;
+  }
+
+  .welcome {
+    height: 50vh;
+  }
+
+  .welcome p {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .buttons {
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .notes {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .timetable-card {
+    width: 90%;
+    height: auto;
+  }
+
+  .notice-card,
+  .complaint-card {
+    width: 95%;
+  }
+
+  .header,
+  .header1,
+  .header2,
+  .header3 {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+
+@media screen and (max-width: 768px) {
+  .topBarSection {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+  }
+
+  .items {
+    flex-wrap: wrap;
+    margin-left: 0;
+  }
+
+  .items li {
+    margin: 10px 20px;
+    font-size: small;
+  }
+
+  .welcome {
+    height: 40vh;
+    text-align: center;
+  }
+
+  .welcome p {
+    font-size: 26px;
+    flex-direction: column;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .notes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .timetables {
+    grid-template-rows: auto;
+  }
+
+  .timetable-card img {
+    width: 90%;
+    margin-left: 5%;
+  }
+
+  .notice-card,
+  .complaint-card {
+    width: 95%;
+    height: auto;
+  }
+
+  .header,
+  .header1,
+  .header2,
+  .header3 {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+
+@media screen and (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+
+  .topBarSection {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+  }
+
+  .topBarSection h2 {
+    font-size: 20px;
+  }
+
+  .items {
+    flex-direction: column;
+    margin-left: 0;
+  }
+
+  .welcome {
+    height: 35vh;
+    padding: 10px;
+  }
+
+  .welcome p {
+    font-size: 22px;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+
+  .buttons button {
+    width: 150px;
+    height: 45px;
+  }
+
+  .notes {
+    grid-template-columns: 1fr;
+  }
+
+  .notice-card,
+  .complaint-card {
+    width: 90%;
+    padding: 10px;
+  }
+
+  .footer {
+    height: auto;
+    font-size: small;
+  }
+}
+
+
+@media screen and (max-width: 360px) {
+  .welcome p {
+    font-size: 18px;
+  }
+
+  .buttons button {
+    width: 130px;
+    height: 40px;
+    font-size: 14px;
+  }
+
+  .notes-card {
+    width: 90%;
+    height: auto;
+  }
+
+  .notice-card,
+  .complaint-card {
+    width: 95%;
+  }
+}
+/* For Normal phones */
+
+@media screen and (max-width: 480px) {
+  body {
+    font-size: 14px;
+    overflow-x: hidden;
+  }
+
+  .topBarSection {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .topBarSection h2 {
+    font-size: 22px;
+    margin-left: 0;
+  }
+
+  .topBarSection .items {
+    flex-direction: column;
+    margin: 10px 0 0 0;
+    padding: 0;
+  }
+
+  .items li {
+    margin: 8px 0;
+    font-size: 14px;
+  }
+
+  marquee {
+    font-size: 13px;
+  }
+
+  .welcome {
+    height: 40vh;
+    background-position: center;
+    text-align: center;
+    color: white;
+  }
+
+  .welcome p {
+    font-size: 22px;
+    flex-direction: column;
+    padding: 20px 10px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+  }
+
+  .buttons button {
+    width: 160px;
+    height: 45px;
+    font-size: 15px;
+  }
+
+  .notes {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .notes-card {
+    width: 90%;
+    height: auto;
+    padding: 15px;
+    margin-left: 0;
+  }
+
+  .notes-card button {
+    width: 100px;
+    height: 35px;
+    font-size: 13px;
+  }
+
+  .notice-card,
+  .complaint-card {
+    width: 95%;
+    height: auto;
+    margin: 10px auto;
+    padding: 15px;
+  }
+
+  .timetable-card {
+    width: 95%;
+    height: auto;
+    margin: 10px auto;
+  }
+
+  .timetable-card img {
+    width: 100%;
+    height: auto;
+    margin: 0;
+  }
+
+  .header,
+  .header1,
+  .header2,
+  .header3 {
+    width: 100%;
+    margin-left: 0;
+    font-size: 14px;
+    height: auto;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .footer {
+    width: 100%;
+    height: auto;
+    padding: 10px 0;
+    font-size: 13px;
+  }
+}
+
